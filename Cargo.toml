@@ -1,0 +1,37 @@
+[package]
+name = "sodot-solana-example"
+version = "0.1.0"
+edition = "2021"
+description = "Example demonstrating Sodot MPC key generation and Solana transaction signing"
+authors = ["Sodot"]
+
+[dependencies]
+# Async runtime
+tokio = { version = "1", features = ["full"] }
+
+# HTTP client
+reqwest = { version = "0.12", features = ["json"] }
+
+# Serialization
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# Solana SDK
+solana-sdk = "3.0.0"
+solana-client = "3.1.8"
+solana-system-interface = { version = "3.0.0", features = ["bincode"] }
+
+# Base58 encoding (for Solana addresses)
+bs58 = "0.5"
+
+# Hex encoding
+hex = "0.4"
+
+# Environment variables
+dotenvy = "0.15"
+
+# Error handling
+anyhow = "1"
+
+# Futures for concurrent operations
+futures = "0.3"
